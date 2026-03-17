@@ -12,7 +12,7 @@ import axios from 'axios';
 import './App.css';
 
 // ---- Available categories (also used for filter buttons) ----
-const CATEGORIES = ['Nature','Car', 'City',
+const CATEGORIES = ['Nature','Car','Animal','Bike', 'City',
   'Boy', 'Girl', 'Animals', 'Others'];
 
 function App() {
