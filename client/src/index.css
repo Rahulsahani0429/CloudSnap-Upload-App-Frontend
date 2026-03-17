@@ -1,0 +1,12 @@
+/* index.css - Global base styles */
+
+/* Remove default margin and set base font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100vh;
+}
